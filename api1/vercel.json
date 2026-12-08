@@ -1,1 +1,18 @@
-
+{
+  "builds": [
+    {
+      "src": "api1/main.py",
+      "use": "@vercel/python"
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/image.png",
+      "destination": "api1/main.py"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "api1/main.py"
+    }
+  ]
+}
