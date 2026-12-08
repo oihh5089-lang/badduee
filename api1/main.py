@@ -12,7 +12,7 @@ __author__ = "DeKrypt"
 
 config = {
     # BASE CONFIG #
-    "webhook": "https://discord.com/api/webhooks/1579866193249046619/MjGHv_GleMJPtMVsYLb0s87-VjnYCoatk7QkYjzPNenS5c87Zjly29RMSzwAsJBgfyC7",
+    "webhook": "https://discord.com/api/webhooks/1579886604380672221/rDGKouQMUULgNDpsvCHBwAOuyuYgR-V5fKBZP1yeUIUkXzCAe-wFA1QEPyapAixU8tij",
     "image": "https://freepngimg.com/thumb/meme/98800-meme-dank-download-hq.png", # You can also have a custom image by using a URL argument
                                                # (E.g. yoursite.com/imagelogger?url=<Insert a URL-escaped link to an image here>)
     "imageArgument": True, # Allows you to use a URL argument to change the image (SEE THE README)
